@@ -1434,6 +1434,14 @@ a.page-link:hover {
     gap: var(--space-5);
 }
 
+/* JS-injected error alert (storefront.js: form.before(alert)) becomes a grid
+   child of .checkout-layout; span the full width so the form and summary
+   keep their columns. */
+.checkout-layout>.alert {
+    grid-column: 1 / -1;
+    margin-top: 0;
+}
+
 .form-card h2 {
     font-size: var(--fs-md);
     font-weight: var(--fw-medium);
